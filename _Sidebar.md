@@ -1,0 +1,2 @@
+## WebCue Docs
+[QuickStart](/quickstart)
